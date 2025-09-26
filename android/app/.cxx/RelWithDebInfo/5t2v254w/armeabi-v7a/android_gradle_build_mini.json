@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/react.native/Downloads/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/react.native/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/RelWithDebInfo/5t2v254w/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/react.native/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/RelWithDebInfo/5t2v254w/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

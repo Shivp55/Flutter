@@ -1,0 +1,2 @@
+/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/RelWithDebInfo/5t2v254w/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/RelWithDebInfo/5t2v254w/armeabi-v7a/CMakeFiles/rebuild_cache.dir

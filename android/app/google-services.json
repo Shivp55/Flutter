@@ -1,0 +1,70 @@
+{
+  "project_info": {
+    "project_number": "751101321925",
+    "project_id": "platform-you-96859",
+    "storage_bucket": "platform-you-96859.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751101321925:android:36c2cc0675ddeeb20f06ac",
+        "android_client_info": {
+          "package_name": "com.app.platform20"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "751101321925-0nb3rupp578mkqcdrvgdaef1mmjtanho.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.platform20",
+            "certificate_hash": "e765d0a9a30fdc2c02ac3852ba484280c9b38f14"
+          }
+        },
+        {
+          "client_id": "751101321925-1mjkk2i4svsfu2l4f8hkolb40utrlb4h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.platform20",
+            "certificate_hash": "4ca6480a4ee7131e5b2ee0d4a89b449e24ea98a4"
+          }
+        },
+        {
+          "client_id": "751101321925-77ip2udvdn1b5kdqmvpva2u16eloisli.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.platform20",
+            "certificate_hash": "5b08b14ca0501622ebe33c6d88a1969eb7fec9d6"
+          }
+        },
+        {
+          "client_id": "751101321925-o53i02ivq5k3vb1mu7ve1g61lf687cka.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCldAG4c8N4YyIbBNUJqqjxoQNtjfvfz1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "751101321925-o53i02ivq5k3vb1mu7ve1g61lf687cka.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "751101321925-5mhb6v4jtncn660ad8r3hd2grqg8eqo5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.platform20"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

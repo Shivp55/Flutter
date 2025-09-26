@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/Users/react.native/Downloads/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/react.native/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/Debug/5u5w2957/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/react.native/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/react.native/Desktop/flutter_team_project /platform20_flutter_2170/android/app/.cxx/Debug/5u5w2957/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/react.native/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/react.native/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

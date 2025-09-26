@@ -1,0 +1,115 @@
+name: platform20
+description: A new Flutter project.
+
+publish_to: 'none'
+
+#version: 1.0.0+12
+version: 1.0.0+13
+#version: 2.2.6
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.3.0
+  sign_in_with_apple:
+  jwt_decode_full:
+  colorful_safe_area: ^1.0.0
+  cupertino_icons: ^1.0.6
+  device_info_plus: ^9.1.1
+  badges:
+  dio: ^5.4.0
+  fancy_shimmer_image: ^2.0.3
+  file_picker: ^9.0.1
+  firebase_auth:
+  firebase_core:
+  syncfusion_flutter_charts: ^28.2.3
+  firebase_messaging:
+  flutter_easyloading: ^3.0.5
+  google_places_flutter:
+  flutter_facebook_auth: ^6.0.3
+  flutter_widget_from_html: ^0.16.0
+  flutter_local_notifications: ^18.0.1
+  flutter_screenutil: 5.9.3
+  flutter_stripe:
+  get: ^4.6.5
+  get_storage: ^2.1.1
+  google_sign_in: ^6.2.1
+  image_cropper: ^9.1.0
+  auto_height_grid_view: ^1.0.0
+  image_picker: ^1.0.5
+  in_app_review: ^2.0.8
+  logger: ^2.0.2+1
+  package_info_plus:
+  the_apple_sign_in: ^1.1.1
+  url_launcher: ^6.2.2
+  intl: ^0.20.2
+  pinput: ^3.0.1
+  flutter_logger:
+    path: flutter_logger
+  connectivity_plus: ^5.0.2
+  carousel_slider: ^5.0.0
+  dots_indicator: ^3.0.0
+  intl_phone_field: ^3.2.0
+  simple_html_css: ^4.0.0
+  flutter_rating_bar: ^4.0.1
+  interval_time_picker: ^3.0.0+6
+  geolocator:
+  location:
+  permission_handler:
+  geocoding:
+  syncfusion_flutter_datepicker: any
+#  flutter_inapp_purchase: ^5.6.2
+  in_app_purchase: ^3.2.1
+  shared_preferences: ^2.2.3
+  local_auth: ^2.3.0
+  pull_to_refresh_flutter3: ^2.0.2
+  firebase_analytics:
+  dropdown_button2: ^2.3.9
+  horizontal_stepper_flutter:
+  dotted_border: ^2.1.0
+  country_picker: ^2.0.26
+  csc_picker: ^0.2.7
+  flutter_chat_bubble: ^2.0.2
+  open_filex: ^4.5.0
+  change_app_package_name: ^1.4.0
+  google_maps_flutter:
+  webview_flutter:
+  go_router: ^14.8.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/fonts/
+
+  fonts:
+    - family: monte
+      fonts:
+        - asset: assets/fonts/MontaguSlab_36pt-Medium.ttf
+          weight: 400
+
+    - family: Outfit
+      fonts:
+        - asset: assets/fonts/outfit/Outfit-Regular.ttf
+
+    - family: PublicSans
+      fonts:
+        - asset: assets/fonts/publicSans/PublicSans-Regular.ttf
+
+    - family: RadioCanada
+      fonts:
+        - asset: assets/fonts/radio_canada/RadioCanada-Regular.ttf
+
+
+
